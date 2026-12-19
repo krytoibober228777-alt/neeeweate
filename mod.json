@@ -1,0 +1,28 @@
+{
+  "geode": "5.11.2",
+  "gd": {
+    "android": "2.2081"
+  },
+  "id": "myname.autodeco",
+  "name": "Auto Deco",
+  "version": "v1.1.0",
+  "developer": "myname",
+  "description": "Decorates the selected structure in the editor",
+  "settings": {
+    "api-key": {
+      "type": "string",
+      "name": "Gemini API key",
+      "default": ""
+    },
+    "model": {
+      "type": "string",
+      "name": "Gemini model",
+      "default": "gemini-3.8-flash"
+    },
+    "theme": {
+      "type": "string",
+      "name": "Theme (English)",
+      "default": "modern glow"
+    }
+  }
+}
